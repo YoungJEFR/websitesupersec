@@ -1,0 +1,105 @@
+.page {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: #0b1224;
+  color: #e2e8f0;
+  padding: 32px 20px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 10px;
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 999px;
+  color: #cbd5e1;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.title {
+  font-size: 32px;
+  color: #f8fafc;
+}
+
+.subtitle {
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(220px, 280px) 1fr;
+  gap: 16px;
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.photoWrap {
+  width: 100%;
+}
+
+.photo {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  object-fit: cover;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.text {
+  display: grid;
+  gap: 8px;
+}
+
+.name {
+  font-weight: 800;
+  font-size: 20px;
+  color: #f8fafc;
+}
+
+.role {
+  color: #cbd5e1;
+}
+
+.storyList {
+  list-style: disc;
+  padding-left: 18px;
+  color: #cbd5e1;
+  line-height: 1.6;
+  display: grid;
+  gap: 6px;
+}
+
+.fadeIn {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 420ms ease, transform 420ms ease;
+}
+
+[data-visible='true'] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+}
+
